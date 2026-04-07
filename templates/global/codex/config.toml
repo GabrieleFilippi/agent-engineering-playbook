@@ -1,0 +1,28 @@
+# Personal Codex defaults
+#
+# Verified against current OpenAI Codex config docs on 2026-04-07.
+# Keep this file focused on personal defaults. Put repository-specific rules
+# in the target repo's AGENTS.md and, when needed, .codex/config.toml.
+
+model = "gpt-5.4"
+model_provider = "openai"
+approval_policy = "on-request"
+sandbox_mode = "read-only"
+allow_login_shell = true
+model_reasoning_effort = "medium"
+model_verbosity = "medium"
+personality = "pragmatic"
+
+# Example optional profile for trusted coding sessions.
+# Use only if you intentionally want Codex to edit within the workspace
+# without staying in read-only mode by default.
+#
+# [profiles.coding]
+# sandbox_mode = "workspace-write"
+# approval_policy = "on-request"
+# model_reasoning_effort = "medium"
+
+# Mark trusted repositories explicitly when needed.
+#
+# [projects."/absolute/path/to/project"]
+# trust_level = "trusted"
