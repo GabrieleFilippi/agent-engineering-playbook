@@ -18,8 +18,8 @@ At the end of the first pass, the repository should have:
 2. Run the bootstrap script if the repository does not already have the project-local files you need.
 3. Read the root docs and existing instructions.
 4. Fill in `docs/ai/repo-onboarding-checklist.md`.
-5. Create `docs/ai/project-brief.md` for the actual task.
-6. Create `docs/ai/execution-plan.md` if the task is not trivial.
+5. Create `docs/ai/project-brief.md` for the actual task. Keep the guidance prompts and write the task-specific answers below them.
+6. Create `docs/ai/execution-plan.md` if the task is not trivial. Keep the guidance prompts and write the task-specific answers below them.
 7. Only then start implementation.
 
 ## Extra Rule For Existing Repositories

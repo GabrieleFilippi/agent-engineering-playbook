@@ -27,12 +27,19 @@ Working style:
 - `medium` effort by default
 - use `high` only for risky debugging, migrations, or design-heavy work
 
+Optional additions after the baseline is stable:
+
+- one code-aware context engine for large repositories
+- one markdown knowledge vault for cross-project notes
+- read-only MCP access to that vault if you repeatedly need it during work
+
 Do not add yet:
 
 - hooks
 - plugins
 - many MCP servers
 - more than 2 to 4 custom skills
+- vector search over notes unless full-text and metadata are already failing you
 
 ## Recipe 2: Team Repository
 
@@ -45,6 +52,12 @@ Add on top of Recipe 1:
 - a standard review skill and review checklist
 - a small set of shared project-local skills
 - a source-of-truth rule for where durable instructions live
+
+Optional when the repository or workflow is large enough:
+
+- a code-aware MCP retrieval layer or context capsule tool
+- a shared research vault or operational vault outside the repo
+- read-only access from the agent to that vault
 
 Recommended source-of-truth rule:
 
@@ -70,6 +83,12 @@ Good first automation choices:
 - PR review
 - security review
 - CI failure triage
+
+Good first retrieval upgrades:
+
+- exact metadata over research notes
+- full-text or indexed search over markdown
+- structure-aware code retrieval before embeddings
 
 ## What Usually Fails
 

@@ -44,6 +44,41 @@ Default to `medium`. Move up only when the task genuinely needs deeper search or
 - Turn repetitive workflows into skills or hooks instead of restating them.
 - Use MCP for volatile external context instead of re-pasting it every session.
 
+## Retrieval Hierarchy
+
+When you need more information, prefer this order:
+
+1. exact repository file or command output
+2. grep, full-text, or metadata search
+3. structure-aware retrieval such as impact graphs, file skeletons, or context capsules
+4. external knowledge vault search
+5. vector or semantic search
+6. summary or handoff note
+
+The key idea is simple: use the cheapest retrieval method that can still find the right thing.
+
+For code, structure-aware retrieval usually beats plain vector search.
+
+For markdown knowledge bases, metadata plus full-text search should usually come before embeddings.
+
+## External Knowledge Vaults
+
+It is reasonable to keep a separate markdown knowledge vault for:
+
+- cross-project notes
+- vendor capability notes
+- operating checklists
+- personal architecture patterns
+
+If you do this, keep the repository contract in the repository and treat the vault as a secondary memory layer.
+
+For vault tooling such as Obsidian, prefer:
+
+- stable properties or frontmatter
+- backlinks and note structure
+- CLI or read-only MCP access
+- semantic search only when fuzzy recall is a real problem
+
 ## Memory Bloat Smells
 
 - `AGENTS.md` or `CLAUDE.md` keeps growing after every task

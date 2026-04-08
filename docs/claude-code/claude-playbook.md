@@ -40,6 +40,8 @@ Use them deliberately instead of letting long sessions drift.
 - MCP connections
 - plugins and GitHub Actions integrations
 
+If a Codex MCP server is available, prefer using it for bounded implementation slices and parallel execution-heavy tasks, then keep integration and final review in the main Claude thread.
+
 ## Prompting Standard
 
 Use the same high-signal prompt shape as with Codex:
@@ -63,3 +65,9 @@ Operational heuristic:
 - max: incident response, migrations, security-sensitive work
 
 Default to `medium`, increase only when the task is truly under-specified or risky.
+
+## Codex MCP Preference
+
+When Claude Code is the active main agent and Codex is reachable through MCP, treat Codex as the preferred execution backend for bounded implementation slices, especially when the work can run in parallel or would otherwise consume a lot of Claude context.
+
+Keep the main Claude thread responsible for planning, orchestration, integration, validation, and final acceptance. Skip the Codex handoff only when the task is too small or the coordination overhead would cost more than it saves.

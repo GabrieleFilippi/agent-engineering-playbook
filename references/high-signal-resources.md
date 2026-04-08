@@ -71,6 +71,13 @@ Last reviewed: 2026-04-08.
 - Best use: experimentation and cross-tool skill distribution.
 - Caution: treat it as a marketplace, not a trust boundary. Review before installation.
 
+### `vexp`
+
+- URL: <https://vexp.dev/docs>
+- Why it matters: one of the clearest examples of a local-first, code-aware context engine exposed over MCP instead of a generic vector-only memory layer.
+- Best use: large repositories where token burn is dominated by code exploration and repeated file reads.
+- Caution: the token-savings claims come from the vendor's own docs, so validate the real gain on your codebase before standardizing on it.
+
 ## How To Read This List
 
 If you only use three external resources, use:

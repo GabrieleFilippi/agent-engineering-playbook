@@ -27,7 +27,7 @@ If you only optimize four things, optimize these:
 
 1. Keep durable context in files, not prompts.
 2. Split discovery from implementation.
-3. Use smaller or faster agents for read-only work.
+3. Use smaller or faster agents for read-only work and bounded low-risk implementation slices.
 4. Reset or fork threads before they become a mixed archive of unrelated work.
 
 ## Context Budget By Task Type
@@ -159,6 +159,22 @@ Bad sequence:
 2. reading every doc
 3. reading many files before identifying the real entrypoint
 
+## Retrieval Beats Raw Context
+
+Do not treat the context window as your primary retrieval system.
+
+Prefer this order:
+
+1. exact file or note reference
+2. grep, full-text, or metadata search
+3. structure-aware retrieval such as impact graphs, skeletons, or context capsules
+4. vector or hybrid search
+5. summaries
+
+For code repositories, structure-aware retrieval usually gives better signal per token than generic embeddings.
+
+For markdown note systems, metadata and full-text search should usually come before vector search.
+
 ## Thread Management
 
 Use a new thread when:
@@ -202,23 +218,27 @@ Use a fast or cheaper model for:
 - file discovery
 - summarizing logs
 - writing first-pass checklists
+- bounded implementation slices with clear specs, ownership, and validation
 
 Use the strongest model for:
 
-- the main implementation path
+- the main implementation path when the task is ambiguous or high-risk
 - ambiguous debugging
 - risky design choices
+- integration of delegated code changes
 - final review on high-risk changes
 
 The mistake is using the strongest model for everything or the weakest model on the critical path.
+
+If a smaller or cheaper agent writes code, the main agent should still review the diff, run or confirm validation, and decide whether the change is safe to keep.
 
 ## Multi-Agent Cost Pattern
 
 The cheapest effective pattern is usually:
 
-1. one small or fast agent explores
-2. one strong agent implements
-3. one fast reviewer checks the result
+1. one small or fast agent explores or implements a bounded slice
+2. one strong main agent integrates and reviews
+3. one additional fast reviewer checks the result only when the risk justifies it
 
 The expensive bad pattern is:
 
@@ -256,6 +276,17 @@ Bad requests:
 - "explain everything"
 - "give me every possible option"
 - "write a long detailed analysis" when implementation is the goal
+
+## If You Build Your Own Wrapper
+
+If you are building an API-side coding wrapper or orchestration tool, structure prompts for cacheability:
+
+- put stable instructions first
+- keep examples stable
+- append variable task data near the end
+- reuse consistent cache keys when the platform supports them
+
+This is one of the few optimizations that can cut both latency and token cost without changing the task itself.
 
 ## Phase Budgeting
 

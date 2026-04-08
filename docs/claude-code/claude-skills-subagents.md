@@ -28,6 +28,8 @@ Anthropic currently documents three especially important built-in subagents:
 
 Explore is especially useful for cost control because Anthropic documents it as running on Haiku for fast, low-latency codebase exploration.
 
+Claude Code also supports subagent-specific model and effort overrides. Use cheaper models or lower effort for bounded, output-heavy subtasks and clear low-risk implementation slices. Keep the main thread on the session model for integration and final review.
+
 ## Hooks
 
 Hooks are one of Claude Code's strongest production features.
@@ -46,6 +48,18 @@ Keep hook logic narrow and deterministic. Hooks are guardrails, not a second age
 Use plugins and GitHub Actions only after the local interactive workflow is reliable.
 
 Anthropic currently recommends the official code-review plugin in place of the old `/review` command.
+
+## Cross-Tool Heuristic
+
+If Claude Code is the active main agent and a Codex MCP server is available, one pragmatic pattern is to let Claude delegate bounded execution-heavy tasks to Codex, including parallel slices when ownership is clear.
+
+This can shift verbose coding turns out of the main Claude conversation and may reduce Claude token usage. The server may be local or remote and authenticated, depending on how your environment exposes Codex.
+
+Treat it as a practical interop pattern built from documented Claude MCP support and Codex MCP server support, not as a vendor-documented Claude-only workflow.
+
+In practice, if Codex MCP is available, prefer it for bounded code-writing slices and parallel execution before reaching for more Claude-native general-purpose delegation.
+
+When using this pattern, keep final review, validation, and acceptance in the main Claude thread. Use separate worktrees if Claude and Codex may edit overlapping files.
 
 ## Decision Rule
 

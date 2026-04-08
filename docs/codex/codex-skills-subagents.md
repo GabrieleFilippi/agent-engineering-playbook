@@ -42,9 +42,15 @@ Use subagents for work that is concrete, self-contained, and helpful in parallel
 
 Keep the critical path in the main thread. Do not hand off urgent blocking work and then sit idle waiting for it.
 
+For bounded implementation slices, prefer custom agents with explicit ownership and, when appropriate, lighter `model` or `model_reasoning_effort` settings than the main thread.
+
 ## Cost Pattern
 
-Use fast or small models for read-only side work when possible. Save the strongest model for the main thread or the final review.
+Use fast or small models for read-only side work and tightly scoped code-writing tasks when the requirements and validation are already clear.
+
+Save the strongest model and higher effort for the main thread, ambiguous work, integration, and final review.
+
+If a smaller subagent writes code, have the main thread review the diff before accepting it.
 
 This is especially effective when one agent explores the repository while another handles implementation in a separate worktree.
 

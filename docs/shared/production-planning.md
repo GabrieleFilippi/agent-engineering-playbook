@@ -57,4 +57,6 @@ Use secondary agents only for:
 - narrow implementation slices
 - review or test triage
 
+Secondary agents may implement bounded low-risk slices, but the main agent should remain responsible for integration, validation, and final review.
+
 Avoid using multiple agents on the same files unless each runs in a separate worktree or the write scope is clearly partitioned.

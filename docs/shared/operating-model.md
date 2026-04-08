@@ -57,8 +57,10 @@ This keeps durable guidance discoverable while leaving task state in a predictab
 ## Default Delivery Flow
 
 1. Create or refresh `docs/ai/project-brief.md`.
+   Keep the section guidance in the file and add the task-specific answers below it.
 2. Run a repository onboarding pass if the codebase is unfamiliar.
 3. Create `docs/ai/execution-plan.md` for any non-trivial task.
+   Keep the section guidance in the file and add the task-specific answers below it.
 4. Execute in small verified steps.
 5. Run tests and checks.
 6. Review against `docs/ai/code-review-checklist.md`.

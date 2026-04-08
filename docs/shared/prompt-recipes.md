@@ -63,5 +63,5 @@ Constraints
 Do not edit code yet. Surface assumptions and irreversible steps explicitly.
 
 Done when
-docs/ai/execution-plan.md includes ordered steps, risks, validation, rollout, and rollback.
+docs/ai/execution-plan.md includes ordered steps, risks, validation, rollout, and rollback while preserving the local guidance prompts.
 ```

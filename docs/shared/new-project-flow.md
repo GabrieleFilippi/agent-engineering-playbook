@@ -17,7 +17,7 @@ At the end of this flow, the repository should have:
 1. Create the repository and its normal project scaffold.
 2. Run the bootstrap script from this playbook into the new repository.
 3. Fill in `AGENTS.md` and `CLAUDE.md` with real commands and architecture notes.
-4. Fill in `docs/ai/project-brief.md`.
+4. Fill in `docs/ai/project-brief.md` without deleting the guidance prompts. Put the project-specific answers below each prompt.
 5. Fill in `docs/ai/new-project-checklist.md`.
 6. Define the smallest trustworthy validation commands.
 7. Add one project-local onboarding skill if the repository is likely to be revisited.
