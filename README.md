@@ -42,6 +42,26 @@ Le istruzioni effettive che gli agenti devono seguire durante il lavoro dovrebbe
 
 Approfondimento: [`docs/shared/how-to-use-this-repo.md`](./docs/shared/how-to-use-this-repo.md)
 
+## What Is Actually Useful Here
+
+Se vuoi il materiale piu operativo e meno derivato dalla documentazione, parti da:
+
+- [`references/high-signal-resources.md`](./references/high-signal-resources.md)
+- [`references/import-candidates.md`](./references/import-candidates.md)
+- [`docs/shared/token-economy-playbook.md`](./docs/shared/token-economy-playbook.md)
+- [`docs/shared/practical-stack-recipes.md`](./docs/shared/practical-stack-recipes.md)
+- [`docs/shared/agent-anti-patterns.md`](./docs/shared/agent-anti-patterns.md)
+- [`docs/shared/prompt-recipes.md`](./docs/shared/prompt-recipes.md)
+
+Questi file raccolgono:
+
+- repo e standard esterni che vale davvero la pena leggere o importare
+- regole pratiche su come spendere bene token, contesto, effort e thread
+- una gerarchia chiara tra docs ufficiali, repo ufficiali con esempi, standard aperti e community tools
+- stack recipes pratiche per solo project, team repo e repo production-sensitive
+- pattern che fanno sprecare token e peggiorano gli agenti
+- prompt corti ma ad alto rendimento per onboarding, delivery e review
+
 ## Quick Start
 
 1. Leggi [`docs/shared/operating-model.md`](./docs/shared/operating-model.md).
@@ -67,6 +87,8 @@ Approfondimento: [`docs/shared/how-to-use-this-repo.md`](./docs/shared/how-to-us
    - `docs/ai/execution-plan.md`
    - `docs/ai/new-project-checklist.md` per repo nuovi
    - `docs/ai/repo-onboarding-checklist.md` per repo esistenti
+   - skill `repo-onboarding`
+   - skill `pr-review`
 
 ## Global Setup
 
@@ -87,6 +109,10 @@ Guida: [`docs/shared/personal-global-setup.md`](./docs/shared/personal-global-se
 - Nuovo progetto: [`docs/shared/new-project-flow.md`](./docs/shared/new-project-flow.md)
 - Repo esistente: [`docs/shared/existing-project-flow.md`](./docs/shared/existing-project-flow.md)
 - Onboarding repo esistente: [`docs/shared/existing-repo-onboarding.md`](./docs/shared/existing-repo-onboarding.md)
+- Token economy: [`docs/shared/token-economy-playbook.md`](./docs/shared/token-economy-playbook.md)
+- Stack recipes pratiche: [`docs/shared/practical-stack-recipes.md`](./docs/shared/practical-stack-recipes.md)
+- Anti-patterns: [`docs/shared/agent-anti-patterns.md`](./docs/shared/agent-anti-patterns.md)
+- Prompt recipes: [`docs/shared/prompt-recipes.md`](./docs/shared/prompt-recipes.md)
 
 ## Recommended Use
 
@@ -101,3 +127,5 @@ Guida: [`docs/shared/personal-global-setup.md`](./docs/shared/personal-global-se
 - [`references/current-landscape-2026-04-07.md`](./references/current-landscape-2026-04-07.md)
 - [`references/official-sources.md`](./references/official-sources.md)
 - [`references/optional-imports.md`](./references/optional-imports.md)
+- [`references/high-signal-resources.md`](./references/high-signal-resources.md)
+- [`references/import-candidates.md`](./references/import-candidates.md)

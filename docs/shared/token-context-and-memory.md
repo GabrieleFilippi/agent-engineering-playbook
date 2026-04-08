@@ -1,5 +1,7 @@
 # Token, Context, And Memory Strategy
 
+For the more operational version of this topic, read `docs/shared/token-economy-playbook.md` too.
+
 The goal is not to use the maximum context window. The goal is to use the smallest context that still produces a reliable result.
 
 ## Memory Layers

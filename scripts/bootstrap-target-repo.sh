@@ -101,12 +101,15 @@ copy_codex() {
   copy_file "$templates_root/codex/AGENTS.md" "$target_dir/AGENTS.md"
   copy_file "$templates_root/codex/.codex/README.md" "$target_dir/.codex/README.md"
   copy_file "$templates_root/codex/.agents/skills/repo-onboarding/SKILL.md" "$target_dir/.agents/skills/repo-onboarding/SKILL.md"
+  copy_file "$templates_root/codex/.agents/skills/pr-review/SKILL.md" "$target_dir/.agents/skills/pr-review/SKILL.md"
 }
 
 copy_claude() {
   copy_file "$templates_root/claude/CLAUDE.md" "$target_dir/CLAUDE.md"
   copy_file "$templates_root/claude/.claude/README.md" "$target_dir/.claude/README.md"
+  copy_file "$templates_root/claude/.claude/settings.json.example" "$target_dir/.claude/settings.json.example"
   copy_file "$templates_root/claude/.claude/skills/repo-onboarding/SKILL.md" "$target_dir/.claude/skills/repo-onboarding/SKILL.md"
+  copy_file "$templates_root/claude/.claude/skills/pr-review/SKILL.md" "$target_dir/.claude/skills/pr-review/SKILL.md"
 }
 
 copy_shared
